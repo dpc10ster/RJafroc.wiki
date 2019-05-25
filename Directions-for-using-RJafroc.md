@@ -6,7 +6,10 @@ Some of you have been still interrupting me in my retired nirvana with questions
 
 Most of my users are still using the JAFROC.exe software on the [Windows software](www.devchakraborty.com) website. I am horrified! This software was written in 2006 and is no longer updated. Frankly, I have better uses for my time than translating R code to C++. 
 
-The current program is written using the R programming language. It is available [here](https://github.com/dpc10ster/RJafroc)! 
+The current program is written using the R programming language. It has far outstripped the capabilities of the Windows software, and I strongly encourage you to use it.
 
+RJafroc is available [here](https://github.com/dpc10ster/RJafroc)! Two sets of instructions are given on this page. If you are already familiar with downloading packages from `GitHub` then you don't need to read any of this. Otherwise, I would start with the short method, which installs the package without downloading all the files. The long method downloads all the files and shows you how to convert the files into an installed package.
+
+I would appreciate comments from users.  
 
 
